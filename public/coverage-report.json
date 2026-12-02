@@ -1,0 +1,2099 @@
+{
+  "catalogVersion": "atlas-b637e07623da",
+  "catalogSha256": "eea8df025b631f88664c0366acce9585f023d57ccdbd99c402abbf65ccfe918d",
+  "medicalReleaseReady": false,
+  "scope": "NON_EXHAUSTIVE_REFERENCE",
+  "structures": [
+    {
+      "id": "REF:brain",
+      "name": "brain",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA55676",
+        "FMA61815",
+        "FMA61965",
+        "FMA61970",
+        "FMA61993",
+        "FMA61996",
+        "FMA61997",
+        "FMA61998",
+        "FMA62394",
+        "FMA62398",
+        "FMA72924",
+        "FMA72925",
+        "FMA78447",
+        "FMA83840"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:cerebellum",
+      "name": "cerebellum",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [
+        "FMA67944"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ1781",
+        "FJ1830"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:pons",
+      "name": "pons",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [
+        "FMA67943"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ1775",
+        "FJ1822"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "DRAFT",
+        "ar": "DRAFT",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:medulla_oblongata",
+      "name": "medulla oblongata",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [
+        "FMA62004"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ1769",
+        "FJ1831"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:spinal_cord",
+      "name": "spinal cord",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA78497"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:cervical_spinal_cord",
+      "name": "cervical spinal cord",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:thoracic_spinal_cord",
+      "name": "thoracic spinal cord",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:lumbar_spinal_cord",
+      "name": "lumbar spinal cord",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:sacral_spinal_cord",
+      "name": "sacral spinal cord",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:conus_medullaris",
+      "name": "conus medullaris",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cauda_equina",
+      "name": "cauda equina",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:dorsal_root",
+      "name": "dorsal root",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:ventral_root",
+      "name": "ventral root",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:dorsal_root_ganglion",
+      "name": "dorsal root ganglion",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:spinal_nerve",
+      "name": "spinal nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cervical_plexus",
+      "name": "cervical plexus",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:brachial_plexus",
+      "name": "brachial plexus",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:lumbar_plexus",
+      "name": "lumbar plexus",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:sacral_plexus",
+      "name": "sacral plexus",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:median_nerve",
+      "name": "median nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:ulnar_nerve",
+      "name": "ulnar nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:radial_nerve",
+      "name": "radial nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:musculocutaneous_nerve",
+      "name": "musculocutaneous nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:axillary_nerve",
+      "name": "axillary nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:femoral_nerve",
+      "name": "femoral nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:obturator_nerve",
+      "name": "obturator nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:sciatic_nerve",
+      "name": "sciatic nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:tibial_nerve",
+      "name": "tibial nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:common_fibular_nerve",
+      "name": "common fibular nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:superior_gluteal_nerve",
+      "name": "superior gluteal nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:inferior_gluteal_nerve",
+      "name": "inferior gluteal nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:sympathetic_trunk",
+      "name": "sympathetic trunk",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cochlear_nerve",
+      "name": "cochlear nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:vestibular_nerve",
+      "name": "vestibular nerve",
+      "system": "nervous",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:ovary",
+      "name": "ovary",
+      "system": "female",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA7214"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "HRA_OVARY_L"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:uterus",
+      "name": "uterus",
+      "system": "female",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:uterine_tube",
+      "name": "uterine tube",
+      "system": "female",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cervix",
+      "name": "cervix",
+      "system": "female",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:vagina",
+      "name": "vagina",
+      "system": "female",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:clitoris",
+      "name": "clitoris",
+      "system": "female",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:mammary_gland",
+      "name": "mammary gland",
+      "system": "female",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:spleen",
+      "name": "spleen",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA7196"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ2561"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "DRAFT",
+        "ar": "DRAFT",
+        "la": "DRAFT"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:thymus",
+      "name": "thymus",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA71193",
+        "FMA71194",
+        "FMA71195"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:lymph_node",
+      "name": "lymph node",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:lymphatic_vessel",
+      "name": "lymphatic vessel",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:thoracic_duct",
+      "name": "thoracic duct",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:right_lymphatic_duct",
+      "name": "right lymphatic duct",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cisterna_chyli",
+      "name": "cisterna chyli",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:palatine_tonsil",
+      "name": "palatine tonsil",
+      "system": "lymphatic",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:thyroid_gland",
+      "name": "thyroid gland",
+      "system": "endocrine",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:parathyroid_gland",
+      "name": "parathyroid gland",
+      "system": "endocrine",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:pituitary_gland",
+      "name": "pituitary gland",
+      "system": "endocrine",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA13889"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ1796"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:pineal_gland",
+      "name": "pineal gland",
+      "system": "endocrine",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:adrenal_gland",
+      "name": "adrenal gland",
+      "system": "endocrine",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA9604",
+        "FMA15629",
+        "FMA15630"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ3129",
+        "FJ3130"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "DRAFT",
+        "ar": "DRAFT",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:pancreatic_islet",
+      "name": "pancreatic islet",
+      "system": "endocrine",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:hypothalamus",
+      "name": "hypothalamus",
+      "system": "endocrine",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA62008"
+      ],
+      "candidateConceptIds": [
+        "FMA83915"
+      ],
+      "meshIds": [
+        "FJ1760",
+        "FJ1808"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "DRAFT",
+        "ar": "DRAFT",
+        "la": "DRAFT"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:external_ear",
+      "name": "external ear",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA52781"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ2811"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:tympanic_membrane",
+      "name": "tympanic membrane",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:malleus",
+      "name": "malleus",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:incus",
+      "name": "incus",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:stapes",
+      "name": "stapes",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cochlea",
+      "name": "cochlea",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:semicircular_canal",
+      "name": "semicircular canal",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:vestibule_of_inner_ear",
+      "name": "vestibule of inner ear",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:retina",
+      "name": "retina",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA7646",
+        "FMA39988",
+        "FMA40120",
+        "FMA40121",
+        "FMA58599",
+        "FMA58604",
+        "FMA58607",
+        "FMA58608"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:lens",
+      "name": "lens",
+      "system": "sensory",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA58241",
+        "FMA58242",
+        "FMA58243"
+      ],
+      "candidateConceptIds": [
+        "FMA58838",
+        "FMA58839",
+        "FMA58840"
+      ],
+      "meshIds": [
+        "FJ1305",
+        "FJ1356"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:skin",
+      "name": "skin",
+      "system": "skin",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [
+        "FMA7163"
+      ],
+      "candidateConceptIds": [
+        "FMA71012"
+      ],
+      "meshIds": [
+        "FJ2810"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "DRAFT",
+        "ar": "DRAFT",
+        "la": "DRAFT"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:epidermis",
+      "name": "epidermis",
+      "system": "skin",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA70593"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:dermis",
+      "name": "dermis",
+      "system": "skin",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA70593"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:hypodermis",
+      "name": "hypodermis",
+      "system": "skin",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:hair_follicle",
+      "name": "hair follicle",
+      "system": "skin",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:sebaceous_gland",
+      "name": "sebaceous gland",
+      "system": "skin",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:sweat_gland",
+      "name": "sweat gland",
+      "system": "skin",
+      "cranialNumber": null,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_1",
+      "name": "olfactory nerve",
+      "system": "nervous",
+      "cranialNumber": 1,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_2",
+      "name": "optic nerve",
+      "system": "nervous",
+      "cranialNumber": 2,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [
+        "FMA50863",
+        "FMA50875",
+        "FMA50878"
+      ],
+      "candidateConceptIds": [],
+      "meshIds": [
+        "FJ1313",
+        "FJ1364",
+        "FJ1772",
+        "FJ1819"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:cranial_3",
+      "name": "oculomotor nerve",
+      "system": "nervous",
+      "cranialNumber": 3,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA52571",
+        "FMA52572",
+        "FMA52573",
+        "FMA52574",
+        "FMA52575",
+        "FMA52576",
+        "FMA52577"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:cranial_4",
+      "name": "trochlear nerve",
+      "system": "nervous",
+      "cranialNumber": 4,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [
+        "FMA50865",
+        "FMA50881",
+        "FMA50882"
+      ],
+      "candidateConceptIds": [
+        "FMA52642",
+        "FMA52643",
+        "FMA52644",
+        "FMA52693",
+        "FMA52698",
+        "FMA52699"
+      ],
+      "meshIds": [
+        "FJ1330",
+        "FJ1381"
+      ],
+      "conceptExists": true,
+      "meshAvailable": true,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "REF:cranial_5",
+      "name": "trigeminal nerve",
+      "system": "nervous",
+      "cranialNumber": 5,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [
+        "FMA52607"
+      ],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "RELATED_CANDIDATES"
+    },
+    {
+      "id": "REF:cranial_6",
+      "name": "abducens nerve",
+      "system": "nervous",
+      "cranialNumber": 6,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_7",
+      "name": "facial nerve",
+      "system": "nervous",
+      "cranialNumber": 7,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_8",
+      "name": "vestibulocochlear nerve",
+      "system": "nervous",
+      "cranialNumber": 8,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_9",
+      "name": "glossopharyngeal nerve",
+      "system": "nervous",
+      "cranialNumber": 9,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_10",
+      "name": "vagus nerve",
+      "system": "nervous",
+      "cranialNumber": 10,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_11",
+      "name": "accessory nerve",
+      "system": "nervous",
+      "cranialNumber": 11,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    },
+    {
+      "id": "REF:cranial_12",
+      "name": "hypoglossal nerve",
+      "system": "nervous",
+      "cranialNumber": 12,
+      "ontologyId": null,
+      "reviewStatus": "PENDING",
+      "sourceReferences": [
+        "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html"
+      ],
+      "conceptIds": [],
+      "candidateConceptIds": [],
+      "meshIds": [],
+      "conceptExists": false,
+      "meshAvailable": false,
+      "geometryVerified": false,
+      "metadataReviewed": false,
+      "translationStatus": {
+        "fr": "MISSING",
+        "ar": "MISSING",
+        "la": "MISSING"
+      },
+      "status": "NO_EXACT_MATCH"
+    }
+  ]
+}
