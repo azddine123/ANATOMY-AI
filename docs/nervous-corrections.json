@@ -1,0 +1,158 @@
+[
+  {
+    "mesh": "FJ1811",
+    "structure": "FMA83740",
+    "name": "interpeduncular fossa",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1760",
+    "structure": "FMA62008",
+    "name": "hypothalamus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1763",
+    "structure": "FMA83740",
+    "name": "interpeduncular fossa",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1752",
+    "structure": "FMA75351",
+    "name": "interventricular foramen",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1768",
+    "structure": "FMA74877",
+    "name": "mammillary body",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1828",
+    "structure": "FMA62327",
+    "name": "tuber cinereum",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1761",
+    "structure": "FMA73464",
+    "name": "brachium of left inferior colliculus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1822",
+    "structure": "FMA67943",
+    "name": "pons",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1742",
+    "structure": "FMA86464",
+    "name": "corpus callosum",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1825",
+    "structure": "FMA61974",
+    "name": "stria terminalis",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1827",
+    "structure": "FMA258714",
+    "name": "right thalamus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1824",
+    "structure": "FMA73413",
+    "name": "right stria medullaris of thalamus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1736",
+    "structure": "FMA73461",
+    "name": "brachium of right superior colliculus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1832",
+    "structure": "FMA61842",
+    "name": "septum of telencephalon",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1782",
+    "structure": "FMA258716",
+    "name": "left thalamus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1734",
+    "structure": "FMA61961",
+    "name": "anterior commissure",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1775",
+    "structure": "FMA67943",
+    "name": "pons",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1778",
+    "structure": "FMA72940",
+    "name": "left stria terminalis",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1799",
+    "structure": "FMA62072",
+    "name": "posterior commissure",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1815",
+    "structure": "FMA74877",
+    "name": "mammillary body",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1808",
+    "structure": "FMA62008",
+    "name": "hypothalamus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1735",
+    "structure": "FMA73462",
+    "name": "brachium of left superior colliculus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1743",
+    "structure": "FMA62032",
+    "name": "habenula",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1780",
+    "structure": "FMA62327",
+    "name": "tuber cinereum",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1809",
+    "structure": "FMA73463",
+    "name": "brachium of right inferior colliculus",
+    "previousSystem": "other"
+  },
+  {
+    "mesh": "FJ1777",
+    "structure": "FMA73414",
+    "name": "left stria medullaris of thalamus",
+    "previousSystem": "other"
+  }
+]
