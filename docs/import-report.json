@@ -1,0 +1,35 @@
+{
+  "structures": 2905,
+  "meshes": 2234,
+  "packs": 40,
+  "bytes": 95702520,
+  "triangles": 4332034,
+  "seconds": 42.1,
+  "systems": {
+    "other": 110,
+    "skeletal": 303,
+    "sensory": 28,
+    "nervous": 146,
+    "muscular": 407,
+    "digestive": 87,
+    "cardiovascular": 1026,
+    "endocrine": 4,
+    "respiratory": 101,
+    "lymphatic": 3,
+    "integumentary": 3,
+    "reproductive": 10,
+    "urinary": 6
+  },
+  "bounds": [
+    [
+      -0.33475896705371117,
+      -0.07870992313845894,
+      -0.046875459686200105
+    ],
+    [
+      0.33284884946572785,
+      1.6517241398847928,
+      0.24696775402174356
+    ]
+  ]
+}
